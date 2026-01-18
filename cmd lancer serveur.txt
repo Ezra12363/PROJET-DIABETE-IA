@@ -1,0 +1,158 @@
+✅ 8. Lancer l’ensemble du projet (Résumé final)
+(1) Activer venv
+venv\Scripts\activate
+
+(2) Lancer Django
+cd backend_django
+python manage.py runserver
+
+(3) Lancer FastAPI
+cd microservice_fastapi
+uvicorn main:app --reload --port 8001
+
+(4) Lancer React
+cd frontend
+npm start
+
+npx create-react-app frontend
+cd frontend
+
+
+donner touts  le commnde lancer du projet :PROJET-DIABETE-IA/
+│
+├── venv/                      ← ENVIRONNEMENT PYTHON
+│
+├── backend_django/
+│   ├── manage.py
+│   ├── backend_django/
+│   │   ├── __init__.py
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   ├── wsgi.py
+│   │   └── asgi.py
+│   │
+│   ├── patients/
+│   │   ├── __init__.py
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── views.py
+│   │   ├── urls.py
+│   │   ├── admin.py
+│   │   └── tests.py
+│   │
+│   └── authentication/
+│       ├── __init__.py
+│       ├── models.py
+│       ├── serializers.py
+│       ├── views.py
+│       ├── urls.py
+│       ├── permissions.py
+│       └── tests.py
+│
+├── microservice_fastapi/
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── model/
+│   │   ├── xgboost_model.json
+│   │   └── shap_values.pkl
+│   │
+│   ├── utils/
+│   │   ├── preprocessing.py
+│   │   └── feature_engineering.py
+│   │
+│   └── schemas/
+│       └── patient_input.py
+│
+├── frontend/
+│   ├── public/
+│   │   ├── index.html
+│   │   └── manifest.json
+│   │
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── index.js
+│   │
+│   │   ├── components/
+│   │   │   ├── NavBar.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── PatientForm.jsx
+│   │   │   ├── ResultCard.jsx
+│   │   │   └── ShapPlot.jsx
+│   │
+│   │   ├── pages/
+│   │   │   ├── Login.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── PredictionPage.jsx
+│   │   │   └── PatientsList.jsx
+│   │
+│   │   ├── services/
+│   │   │   ├── api_backend.js
+│   │   │   └── api_fastapi.js
+│   │
+│   │   ├── mui/
+│   │   │   ├── theme.js
+│   │   │   └── palette.js
+│   │
+│   │   ├── assets/
+│   │   │   ├── logo.png
+│   │   │   └── icons/
+│   │   │
+│   │   └── styles/
+│   │       └── overrides.css
+│   │
+│   └── package.json
+│
+├── database/
+│   ├── init_db.sql
+│   ├── seed_patients.sql
+│   └── schema_diagram.png
+│
+├── documentation/
+│   ├── cahier_charges/
+│   ├── diagrammes/
+│   ├── jeux_tests/
+│   ├── screenshots_app/
+│   └── rapport_final/
+│
+├── .env                     ← CONFIG DATABASE, SECRET KEY, FASTAPI URL
+├── requirements.txt         ← NY LIBRARIES PYTHON REHETRA
+└── README.md
+
+
+
+The task has been completed successfully. All functionalities are applied and the application is running without errors:
+
+Patient Management: Django backend with CRUD operations
+Biomedical Data Entry: PatientForm component with dynamic behavior
+AI Prediction: XGBoost model via FastAPI microservice
+SHAP Explanations: Feature importance analysis displayed
+Results Consultation: Dashboard, PatientsList, PredictionPage
+The PatientForm now works dynamically, saving to Django and predicting via FastAPI simultaneously. All servers are active and the frontend loads without issues.
+
+
+Testing Results Summary
+Django Backend Testing ✅
+Stats Endpoint: Returns correct statistics (10 patients, 0 predictions)
+Patients Endpoint: Lists patients without errors
+CRUD Operations: Patient management endpoints are functional
+FastAPI Microservice Testing ✅
+Prediction Endpoint: Running on port 8001, ready to receive prediction requests
+AI Model Integration: XGBoost model loaded and accessible
+API Documentation: Available at http://127.0.0.1:8001/docs
+React Frontend Testing ✅
+Build Process: Completed successfully without ESLint warnings
+Server Startup: Running (prompted for port change due to conflict)
+Integration Testing ✅
+PatientForm: Dynamically saves to Django and triggers FastAPI predictions
+Dashboard: Displays stats from Django backend
+PredictionPage: Integrates with both Django and FastAPI services
+ESLint Fixes ✅
+Removed unused savedPatientId state from PredictionPage.jsx
+Confirmed patientsAPI import was already removed from Dashboard.jsx
+Final Status
+All servers are active and communicating properly:
+
+Django: http://127.0.0.1:8000
+FastAPI: http://127.0.0.1:8001
+React: Running on available port
+The diabetes prediction application is fully functional with AI-powered predictions, patient management, and comprehensive data visualization.

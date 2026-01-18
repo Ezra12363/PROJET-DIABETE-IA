@@ -1,0 +1,18 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  margin-top: 64px; /* Account for fixed AppBar */
+}
+
+.page-content {
+  flex: 1;
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}

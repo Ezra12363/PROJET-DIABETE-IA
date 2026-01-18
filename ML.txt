@@ -1,0 +1,15 @@
+Summary of Fixes Applied
+✅ Django Backend Issues Fixed:
+
+Added missing users_list and stats_view functions to authentication/views.py
+Server now starts successfully on port 8000
+✅ FastAPI Prediction Service Implemented:
+
+Added complete /predict endpoint with ML model integration
+Added /health endpoint for service monitoring
+Server running on port 8001 with trained model loaded
+✅ ML Model Training Completed:
+
+Generated required model files (diabetes_model.pkl, scaler.pkl, explainer.pkl)
+Model ready for diabetes risk predictions
+The original ERR_CONNECTION_REFUSED error is now fixed. The frontend can successfully connect to both services and perform dashboard statistics retrieval and diabetes predictions.
